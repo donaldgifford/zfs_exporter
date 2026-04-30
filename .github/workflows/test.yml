@@ -124,7 +124,7 @@ jobs:
         uses: anchore/sbom-action/download-syft@v0
 
       - name: Verify builds for all platforms
-        uses: goreleaser/goreleaser-action@v6
+        uses: goreleaser/goreleaser-action@v7.1.0
         with:
           version: "~> v2"
           args: build --snapshot --clean
@@ -146,7 +146,7 @@ jobs:
         uses: anchore/sbom-action/download-syft@v0
 
       - name: Build deb packages
-        uses: goreleaser/goreleaser-action@v6
+        uses: goreleaser/goreleaser-action@v7.1.0
         with:
           version: "~> v2"
           args: release --snapshot --clean --skip=publish,sign
